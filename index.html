@@ -4,41 +4,59 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Peigen 的作品</title>
-<meta name="description" content="Peigen 做的游戏和小说，打开网页就能玩、就能读。">
+<meta name="description" content="Peigen 的游戏、小说、工具和量化交易研究。">
 <meta property="og:title" content="Peigen 的作品">
-<meta property="og:description" content="Peigen 做的游戏和小说，打开网页就能玩、就能读。">
+<meta property="og:description" content="Peigen 的游戏、小说、工具和量化交易研究。">
 <meta property="og:image" content="https://peigen.company/img/snow-stops.jpg">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%231b2429'/><circle cx='16' cy='16' r='6' fill='%23e8a552'/></svg>">
 <style>
-:root{color-scheme:light;--paper:#f3f5f4;--ink:#1b2429;--dim:#5b6a72;--line:#cbd3d6;--serif:'Songti SC','Noto Serif SC','STSong',serif;--sans:'PingFang SC','Noto Sans SC',system-ui,sans-serif}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.7 var(--sans)}
-main{max-width:1120px;margin:0 auto;padding:clamp(28px,6vw,72px) clamp(18px,5vw,48px) 80px}
-header{margin-bottom:clamp(28px,5vw,56px)}h1{font:600 clamp(30px,4.4vw,46px)/1.2 var(--serif);margin:0}header p{margin:10px 0 0;color:var(--dim)}
-ul{list-style:none;margin:0;padding:0;display:grid;gap:56px}
-.work{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:end;color:inherit;text-decoration:none}
-.work img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:3px}
-.work h2{font:600 clamp(28px,3.4vw,40px)/1.2 var(--serif);margin:0 0 12px}.work p{margin:0 0 18px}.work small{color:var(--dim);font-size:15px;display:block;margin-bottom:20px}
-.play{display:inline-block;padding:10px 26px;background:var(--ink);color:#fff;border-radius:3px}.work:hover .play{background:#34454e}
-a:focus-visible{outline:3px solid #b8741f;outline-offset:6px}
-@media(max-width:720px){.work{grid-template-columns:minmax(0,1fr)}}
+:root{color-scheme:light;--paper:#f3f5f4;--ink:#1b2429;--dim:#5b6a72;--line:#d9e0dd;--serif:'Songti SC','Noto Serif SC','STSong',serif;--sans:'PingFang SC','Noto Sans SC',system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 15px/1.6 var(--sans)}
+main{max-width:1120px;margin:auto;padding:clamp(24px,4vw,48px) clamp(18px,4vw,40px) 60px}
+header{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:26px}
+h1{font:600 clamp(28px,3.2vw,38px)/1.2 var(--serif);margin:0}
+header p{margin:6px 0 0;color:var(--dim)}
+ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.work{display:flex;align-items:stretch;min-height:178px;overflow:hidden;border:1px solid var(--line);border-radius:8px;background:#fff;color:inherit;text-decoration:none;transition:border-color .18s,transform .18s}
+.work:hover{border-color:#91aaa1;transform:translateY(-2px)}
+.work img{width:40%;object-fit:cover;flex:none}
+.work .content{padding:17px 18px;display:flex;flex-direction:column;align-items:flex-start}
+.work h2{font:600 22px/1.25 var(--serif);margin:0 0 6px}
+.work p{margin:0 0 7px;color:#394e54;line-height:1.55}
+.work small{color:var(--dim);font-size:13px;line-height:1.5}
+.play{margin-top:auto;padding-top:10px;color:#226756;font-size:13px;font-weight:700}
+.work--tool{min-height:130px}
+.work--tool .symbol{width:40%;display:grid;place-items:center;flex:none;background:#dcebe4;color:#236959;font:600 34px/1 var(--sans)}
+.work--trading .symbol{background:#e0e9f1;color:#345779}
+a:focus-visible{outline:3px solid #b8741f;outline-offset:4px}
+@media(max-width:720px){main{padding:24px 16px 44px}ul{grid-template-columns:1fr;gap:10px}.work{min-height:150px}.work img,.work--tool .symbol{width:34%}.work .content{padding:14px}.work h2{font-size:20px}.work--tool{min-height:112px}}
 </style>
 </head>
 <body>
 <main>
-<header><h1>Peigen 的作品</h1><p>游戏、小说和 <a href="/tools/" style="color:inherit;text-underline-offset:4px">Mac 工具 →</a></p></header>
+<header><h1>Peigen 的作品</h1><p>游戏、小说和工具</p></header>
 <ul>
   <!-- 加新作品：复制下面这一项，改链接、图片和文字 -->
   <li><a class="work" href="/juben/">
     <img src="img/juben.jpg" alt="木桌上一张偷拍的照片，一男一女站在酒店后门">
-    <div><h2>剧本杀</h2><p>婚礼马上要开始了，新娘却不见了。你是婚礼统筹，先去楼上看看，还是找新郎聊聊？</p><small>11 个单人推理故事，含《雪停之后》，手机和电脑都能玩</small><span class="play">开始玩</span></div>
+    <div class="content"><h2>剧本杀</h2><p>婚礼马上要开始了，新娘却不见了。你是婚礼统筹，先去楼上看看，还是找新郎聊聊？</p><small>11 个单人推理故事，含《雪停之后》，手机和电脑都能玩</small><span class="play">开始玩</span></div>
   </a></li>
   <li><a class="work" href="/games/">
     <img src="img/games.jpg" alt="蜡笔画的三个小孩站在夕阳下，标题是熊孩子弹幕">
-    <div><h2>小游戏</h2><p>天黑了，饭好了，回家路上的袜子和雨伞却全在朝你扔东西。拖着走，躲开它们。</p><small>9 款：弹幕、塔防、幸存者、卡牌，手机和电脑都能玩</small><span class="play">开始玩</span></div>
+    <div class="content"><h2>小游戏</h2><p>天黑了，饭好了，回家路上的袜子和雨伞却全在朝你扔东西。拖着走，躲开它们。</p><small>9 款：弹幕、塔防、幸存者、卡牌，手机和电脑都能玩</small><span class="play">开始玩</span></div>
   </a></li>
   <li><a class="work" href="/novels/">
     <img src="img/novels.jpg" alt="雷云里劈下一道闪电，上面写着欠款账单">
-    <div><h2>小说</h2><p>小账房渡劫四次，总算看清了雷云里那行小字：天道是来收账的。他问，您收不收欠条？</p><small>四本连载，共 114 章，第一本的第一卷有英文版</small><span class="play">开始读</span></div>
+    <div class="content"><h2>小说</h2><p>小账房渡劫四次，总算看清了雷云里那行小字：天道是来收账的。他问，您收不收欠条？</p><small>四本连载，共 114 章，第一本的第一卷有英文版</small><span class="play">开始读</span></div>
+  </a></li>
+  <li><a class="work work--tool" href="/tools/">
+    <span class="symbol" aria-hidden="true">⌘</span>
+    <div class="content"><h2>Mac 工具</h2><p>为日常工作打造的小工具。</p><span class="play">查看工具</span></div>
+  </a></li>
+  <li><a class="work work--tool work--trading" href="/trading/">
+    <span class="symbol" aria-hidden="true">↗</span>
+    <div class="content"><h2>Quant Atlas</h2><p>量化交易学习与研究工作台。</p><small>历史数据预览 · 英文界面</small><span class="play">探索市场</span></div>
   </a></li>
 </ul>
 </main>
